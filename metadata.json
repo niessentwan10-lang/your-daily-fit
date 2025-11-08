@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Mijn Garderobe Assistent",
+  "description": "Een slimme outfit-suggestie-app die gepersonaliseerde outfitideeën genereert op basis van uw kleding, agenda, het weer en draagfrequentie.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
